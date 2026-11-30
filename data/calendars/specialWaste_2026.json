@@ -1,0 +1,157 @@
+{
+  "stream": "specialWaste",
+  "kind": "facility",
+  "year": 2026,
+  "rows": [
+    {
+      "plz": "8001",
+      "station": "8001, Neumarkt: Parkplatz am Hirschengraben 13 (vor kantonalem Obergericht)",
+      "date": "2026-03-23"
+    },
+    {
+      "plz": "8002",
+      "station": "8002, Enge: Tessinerplatz",
+      "date": "2026-09-08"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Albisriederstrasse 385 (Alte evangelische Kirche)",
+      "date": "2026-03-27"
+    },
+    {
+      "plz": "8003",
+      "station": "8045, Friesenberg: Bachtobelstrasse (Wertstoff-Sammelstelle)",
+      "date": "2026-04-15"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Langstrasse: Helvetiaplatz",
+      "date": "2026-09-07"
+    },
+    {
+      "plz": "8003",
+      "station": "8002, Enge: Tessinerplatz",
+      "date": "2026-09-08"
+    },
+    {
+      "plz": "8003",
+      "station": "8055, Triemli: Wasserschöpfi/Küngenmatt (Bad Heuried)",
+      "date": "2026-09-10"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Langstrasse: Helvetiaplatz",
+      "date": "2026-09-07"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Industriequartier: Röntgenplatz",
+      "date": "2026-04-18"
+    },
+    {
+      "plz": "8006",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-09-09"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Seefeld: Seefeldstrasse 152 (Wertstoff-Sammelstelle)",
+      "date": "2026-04-14"
+    },
+    {
+      "plz": "8032",
+      "station": "8032, Hottingen: Minervastrasse/Merkurstrasse (Merkurplatz)",
+      "date": "2026-08-29"
+    },
+    {
+      "plz": "8037",
+      "station": "8037, Wipkingen: Röschibachplatz",
+      "date": "2026-08-26"
+    },
+    {
+      "plz": "8038",
+      "station": "8038, Wollishofen: Etzelstrasse/Mutschellenstrasse (Wertstoff-Sammelstelle)",
+      "date": "2026-03-26"
+    },
+    {
+      "plz": "8041",
+      "station": "8041, Leimbach: Leimbachstrasse 160/Klebestrasse (Wertstoff-Sammelstelle)",
+      "date": "2026-08-24"
+    },
+    {
+      "plz": "8044",
+      "station": "8044, Fluntern: Kirche Fluntern / Kreuzung Zürichbergstrasse (Wertstoff-Sammelstelle)",
+      "date": "2026-03-25"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Friesenberg: Bachtobelstrasse (Wertstoff-Sammelstelle)",
+      "date": "2026-04-15"
+    },
+    {
+      "plz": "8046",
+      "station": "8046, Affoltern: Wehntalerstrasse 539 (Zehntenhausplatz )",
+      "date": "2026-09-12"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Albisriederstrasse 385 (Alte evangelische Kirche)",
+      "date": "2026-03-27"
+    },
+    {
+      "plz": "8048",
+      "station": "8048, Altstetten: Lindenplatz",
+      "date": "2026-03-24"
+    },
+    {
+      "plz": "8048",
+      "station": "8048, Altstetten: Lindenplatz",
+      "date": "2026-08-25"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Limmattalstrasse 227-229",
+      "date": "2026-04-17"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Limmattalstrasse 227-229",
+      "date": "2026-08-27"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-09-11"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Schwamendingen: Schwamendingerplatz",
+      "date": "2026-04-13"
+    },
+    {
+      "plz": "8052",
+      "station": "8052, Seebach: Schaffhauserstrasse 801 (Parkplatz hinter Tramhaltestelle Seebach)",
+      "date": "2026-03-28"
+    },
+    {
+      "plz": "8053",
+      "station": "8053, Witikon: Witikonerstrasse 390 (Parkplatz Waag)",
+      "date": "2026-08-28"
+    },
+    {
+      "plz": "8055",
+      "station": "8055, Triemli: Wasserschöpfi/Küngenmatt (Bad Heuried)",
+      "date": "2026-09-10"
+    },
+    {
+      "plz": "8057",
+      "station": "8057, Milchbuck: Milchbuckstrasse 2 (Tramhaltestelle Guggachstrasse)",
+      "date": "2026-04-16"
+    },
+    {
+      "plz": "8064",
+      "station": "8064, Werdhölzli: Recyclinghof",
+      "date": "2026-08-18"
+    }
+  ]
+}

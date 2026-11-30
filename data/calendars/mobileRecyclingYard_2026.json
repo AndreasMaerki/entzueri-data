@@ -1,0 +1,2237 @@
+{
+  "stream": "mobileRecyclingYard",
+  "kind": "facility",
+  "year": 2026,
+  "rows": [
+    {
+      "plz": "8001",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-01-06"
+    },
+    {
+      "plz": "8001",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-01-14"
+    },
+    {
+      "plz": "8001",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-01-22"
+    },
+    {
+      "plz": "8001",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-02-10"
+    },
+    {
+      "plz": "8001",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-02-18"
+    },
+    {
+      "plz": "8001",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-02-26"
+    },
+    {
+      "plz": "8001",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-03-17"
+    },
+    {
+      "plz": "8001",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-03-24"
+    },
+    {
+      "plz": "8001",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-04-02"
+    },
+    {
+      "plz": "8001",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-04-24"
+    },
+    {
+      "plz": "8001",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-05-06"
+    },
+    {
+      "plz": "8001",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-05-15"
+    },
+    {
+      "plz": "8001",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-06-08"
+    },
+    {
+      "plz": "8001",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-06-15"
+    },
+    {
+      "plz": "8001",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-06-23"
+    },
+    {
+      "plz": "8001",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-08-18"
+    },
+    {
+      "plz": "8001",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-08-24"
+    },
+    {
+      "plz": "8001",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-09-02"
+    },
+    {
+      "plz": "8001",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-09-22"
+    },
+    {
+      "plz": "8001",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-09-28"
+    },
+    {
+      "plz": "8001",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-10-07"
+    },
+    {
+      "plz": "8001",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-10-27"
+    },
+    {
+      "plz": "8001",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-11-02"
+    },
+    {
+      "plz": "8001",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-11-11"
+    },
+    {
+      "plz": "8001",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-12-01"
+    },
+    {
+      "plz": "8001",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-12-07"
+    },
+    {
+      "plz": "8001",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-12-16"
+    },
+    {
+      "plz": "8002",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-01-14"
+    },
+    {
+      "plz": "8002",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-01-21"
+    },
+    {
+      "plz": "8002",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-02-18"
+    },
+    {
+      "plz": "8002",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-02-23"
+    },
+    {
+      "plz": "8002",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-03-24"
+    },
+    {
+      "plz": "8002",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-04-01"
+    },
+    {
+      "plz": "8002",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-05-06"
+    },
+    {
+      "plz": "8002",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-05-13"
+    },
+    {
+      "plz": "8002",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-06-15"
+    },
+    {
+      "plz": "8002",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-06-22"
+    },
+    {
+      "plz": "8002",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-08-24"
+    },
+    {
+      "plz": "8002",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-09-01"
+    },
+    {
+      "plz": "8002",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-09-28"
+    },
+    {
+      "plz": "8002",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-10-06"
+    },
+    {
+      "plz": "8002",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-11-02"
+    },
+    {
+      "plz": "8002",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-11-10"
+    },
+    {
+      "plz": "8002",
+      "station": "8001, Bürkliplatz: Lochmannstrasse (Geiserbrunnen)",
+      "date": "2026-12-07"
+    },
+    {
+      "plz": "8002",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-12-15"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-01-06"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-01-15"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-01-16"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-01-28"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-02-10"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-02-19"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Hardbrücke: Gugolzstrasse (Hardplatz)",
+      "date": "2026-02-20"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-03-04"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-03-17"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-03-26"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-03-27"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-04-10"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-04-24"
+    },
+    {
+      "plz": "8003",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-04-25"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-05-07"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Hardbrücke: Gugolzstrasse (Hardplatz)",
+      "date": "2026-05-08"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-05-21"
+    },
+    {
+      "plz": "8003",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-05-30"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-06-08"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-06-16"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-06-17"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-06-29"
+    },
+    {
+      "plz": "8003",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-07-04"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-08-18"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-08-26"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Hardbrücke: Gugolzstrasse (Hardplatz)",
+      "date": "2026-08-27"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-09-08"
+    },
+    {
+      "plz": "8003",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-09-12"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-09-22"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-09-30"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-10-01"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-10-13"
+    },
+    {
+      "plz": "8003",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-10-17"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-10-27"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-11-04"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Hardbrücke: Gugolzstrasse (Hardplatz)",
+      "date": "2026-11-05"
+    },
+    {
+      "plz": "8003",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-11-21"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-12-01"
+    },
+    {
+      "plz": "8003",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-12-09"
+    },
+    {
+      "plz": "8003",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-12-10"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-01-06"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-01-16"
+    },
+    {
+      "plz": "8004",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-01-22"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-02-10"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Hardbrücke: Gugolzstrasse (Hardplatz)",
+      "date": "2026-02-20"
+    },
+    {
+      "plz": "8004",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-02-26"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-03-17"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-03-27"
+    },
+    {
+      "plz": "8004",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-04-02"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-04-24"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Hardbrücke: Gugolzstrasse (Hardplatz)",
+      "date": "2026-05-08"
+    },
+    {
+      "plz": "8004",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-05-15"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-06-08"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-06-17"
+    },
+    {
+      "plz": "8004",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-06-23"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-08-18"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Hardbrücke: Gugolzstrasse (Hardplatz)",
+      "date": "2026-08-27"
+    },
+    {
+      "plz": "8004",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-09-02"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-09-22"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-10-01"
+    },
+    {
+      "plz": "8004",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-10-07"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-10-27"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Hardbrücke: Gugolzstrasse (Hardplatz)",
+      "date": "2026-11-05"
+    },
+    {
+      "plz": "8004",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-11-11"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Stauffacher: St. Jakobstrasse 29",
+      "date": "2026-12-01"
+    },
+    {
+      "plz": "8004",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-12-10"
+    },
+    {
+      "plz": "8004",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-12-16"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Hardbrücke: Neue Hard 10",
+      "date": "2026-01-19"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-01-22"
+    },
+    {
+      "plz": "8005",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-02-03"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Hardbrücke: Neue Hard 10",
+      "date": "2026-02-25"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-02-26"
+    },
+    {
+      "plz": "8005",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-03-10"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Hardbrücke: Neue Hard 10",
+      "date": "2026-03-30"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-04-02"
+    },
+    {
+      "plz": "8005",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-04-16"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Hardbrücke: Neue Hard 10",
+      "date": "2026-05-11"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-05-15"
+    },
+    {
+      "plz": "8005",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-05-28"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Hardbrücke: Neue Hard 10",
+      "date": "2026-06-19"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-06-23"
+    },
+    {
+      "plz": "8005",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-07-03"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Hardbrücke: Neue Hard 10",
+      "date": "2026-08-28"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-09-02"
+    },
+    {
+      "plz": "8005",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-09-14"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Hardbrücke: Neue Hard 10",
+      "date": "2026-10-02"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-10-07"
+    },
+    {
+      "plz": "8005",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-10-19"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Hardbrücke: Neue Hard 10",
+      "date": "2026-11-06"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-11-11"
+    },
+    {
+      "plz": "8005",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-11-23"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Hardbrücke: Neue Hard 10",
+      "date": "2026-12-11"
+    },
+    {
+      "plz": "8005",
+      "station": "8005, Industriequartier: Louis-Favre-Platz",
+      "date": "2026-12-16"
+    },
+    {
+      "plz": "8006",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-01-23"
+    },
+    {
+      "plz": "8006",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-02-06"
+    },
+    {
+      "plz": "8006",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-02-27"
+    },
+    {
+      "plz": "8006",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-03-13"
+    },
+    {
+      "plz": "8006",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-04-07"
+    },
+    {
+      "plz": "8006",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-04-21"
+    },
+    {
+      "plz": "8006",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-05-18"
+    },
+    {
+      "plz": "8006",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-06-03"
+    },
+    {
+      "plz": "8006",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-06-24"
+    },
+    {
+      "plz": "8006",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-07-09"
+    },
+    {
+      "plz": "8006",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-09-03"
+    },
+    {
+      "plz": "8006",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-09-16"
+    },
+    {
+      "plz": "8006",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-10-08"
+    },
+    {
+      "plz": "8006",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-10-21"
+    },
+    {
+      "plz": "8006",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-11-12"
+    },
+    {
+      "plz": "8006",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-11-25"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-01-27"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Tiefenbrunnen: Tramhaltestelle Bahnhof Tiefenbrunnen",
+      "date": "2026-01-29"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-03-03"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Tiefenbrunnen: Tramhaltestelle Bahnhof Tiefenbrunnen",
+      "date": "2026-03-05"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-04-09"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Tiefenbrunnen: Tramhaltestelle Bahnhof Tiefenbrunnen",
+      "date": "2026-04-13"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-05-20"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Tiefenbrunnen: Tramhaltestelle Bahnhof Tiefenbrunnen",
+      "date": "2026-05-22"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-06-26"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Tiefenbrunnen: Tramhaltestelle Bahnhof Tiefenbrunnen",
+      "date": "2026-06-30"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-09-07"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Tiefenbrunnen: Tramhaltestelle Bahnhof Tiefenbrunnen",
+      "date": "2026-09-09"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-10-12"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Tiefenbrunnen: Tramhaltestelle Bahnhof Tiefenbrunnen",
+      "date": "2026-10-14"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-11-16"
+    },
+    {
+      "plz": "8008",
+      "station": "8008, Tiefenbrunnen: Tramhaltestelle Bahnhof Tiefenbrunnen",
+      "date": "2026-11-18"
+    },
+    {
+      "plz": "8032",
+      "station": "8032, Hottingen: Hottingerplatz",
+      "date": "2026-01-20"
+    },
+    {
+      "plz": "8032",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-01-27"
+    },
+    {
+      "plz": "8032",
+      "station": "8032, Hottingen: Hottingerplatz",
+      "date": "2026-02-24"
+    },
+    {
+      "plz": "8032",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-03-03"
+    },
+    {
+      "plz": "8032",
+      "station": "8032, Hottingen: Hottingerplatz",
+      "date": "2026-03-31"
+    },
+    {
+      "plz": "8032",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-04-09"
+    },
+    {
+      "plz": "8032",
+      "station": "8032, Hottingen: Hottingerplatz",
+      "date": "2026-05-12"
+    },
+    {
+      "plz": "8032",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-05-20"
+    },
+    {
+      "plz": "8032",
+      "station": "8032, Hottingen: Hottingerplatz",
+      "date": "2026-06-18"
+    },
+    {
+      "plz": "8032",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-06-26"
+    },
+    {
+      "plz": "8032",
+      "station": "8032, Hottingen: Hottingerplatz",
+      "date": "2026-08-31"
+    },
+    {
+      "plz": "8032",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-09-07"
+    },
+    {
+      "plz": "8032",
+      "station": "8032, Hottingen: Hottingerplatz",
+      "date": "2026-10-05"
+    },
+    {
+      "plz": "8032",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-10-12"
+    },
+    {
+      "plz": "8032",
+      "station": "8032, Hottingen: Hottingerplatz",
+      "date": "2026-11-09"
+    },
+    {
+      "plz": "8032",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-11-16"
+    },
+    {
+      "plz": "8037",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-06-06"
+    },
+    {
+      "plz": "8037",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-07-11"
+    },
+    {
+      "plz": "8037",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-09-19"
+    },
+    {
+      "plz": "8037",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-10-24"
+    },
+    {
+      "plz": "8037",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-11-28"
+    },
+    {
+      "plz": "8038",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-01-05"
+    },
+    {
+      "plz": "8038",
+      "station": "8038, Wollishofen: Wollishoferplatz (Tramdepot)",
+      "date": "2026-02-04"
+    },
+    {
+      "plz": "8038",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-02-09"
+    },
+    {
+      "plz": "8038",
+      "station": "8038, Wollishofen: Wollishoferplatz (Tramdepot)",
+      "date": "2026-03-11"
+    },
+    {
+      "plz": "8038",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-03-16"
+    },
+    {
+      "plz": "8038",
+      "station": "8038, Wollishofen: Wollishoferplatz (Tramdepot)",
+      "date": "2026-04-17"
+    },
+    {
+      "plz": "8038",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-04-23"
+    },
+    {
+      "plz": "8038",
+      "station": "8038, Wollishofen: Wollishoferplatz (Tramdepot)",
+      "date": "2026-05-29"
+    },
+    {
+      "plz": "8038",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-06-05"
+    },
+    {
+      "plz": "8038",
+      "station": "8038, Wollishofen: Wollishoferplatz (Tramdepot)",
+      "date": "2026-07-07"
+    },
+    {
+      "plz": "8038",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-08-17"
+    },
+    {
+      "plz": "8038",
+      "station": "8038, Wollishofen, Schule Hans Asper",
+      "date": "2026-09-05"
+    },
+    {
+      "plz": "8038",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-09-21"
+    },
+    {
+      "plz": "8038",
+      "station": "8038, Wollishofen, Schule Hans Asper",
+      "date": "2026-10-10"
+    },
+    {
+      "plz": "8038",
+      "station": "8038, Wollishofen, Schule Hans Asper",
+      "date": "2026-11-14"
+    },
+    {
+      "plz": "8038",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-11-30"
+    },
+    {
+      "plz": "8038",
+      "station": "8038, Wollishofen, Schule Hans Asper",
+      "date": "2026-12-19"
+    },
+    {
+      "plz": "8041",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-01-05"
+    },
+    {
+      "plz": "8041",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-02-09"
+    },
+    {
+      "plz": "8041",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-03-16"
+    },
+    {
+      "plz": "8041",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-04-23"
+    },
+    {
+      "plz": "8041",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-06-05"
+    },
+    {
+      "plz": "8041",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-08-17"
+    },
+    {
+      "plz": "8041",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-09-21"
+    },
+    {
+      "plz": "8041",
+      "station": "8041, Leimbach: Wegackerstrasse 42 (Kirche)",
+      "date": "2026-10-26"
+    },
+    {
+      "plz": "8041",
+      "station": "8041, Manegg: Spinnereiplatz 1",
+      "date": "2026-11-30"
+    },
+    {
+      "plz": "8044",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-01-23"
+    },
+    {
+      "plz": "8044",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-02-27"
+    },
+    {
+      "plz": "8044",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-04-07"
+    },
+    {
+      "plz": "8044",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-05-18"
+    },
+    {
+      "plz": "8044",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-06-24"
+    },
+    {
+      "plz": "8044",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-09-03"
+    },
+    {
+      "plz": "8044",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-10-08"
+    },
+    {
+      "plz": "8044",
+      "station": "8006, Oberstrass: Rigiplatz",
+      "date": "2026-11-12"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-01-21"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Albisgütli: Tramhaltestelle Strassenverkehrsamt",
+      "date": "2026-01-26"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-02-23"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Albisgütli: Tramhaltestelle Strassenverkehrsamt",
+      "date": "2026-03-02"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-04-01"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Albisgütli: Tramhaltestelle Strassenverkehrsamt",
+      "date": "2026-04-08"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-05-13"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Albisgütli: Tramhaltestelle Strassenverkehrsamt",
+      "date": "2026-05-19"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-06-22"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Albisgütli: Tramhaltestelle Strassenverkehrsamt",
+      "date": "2026-06-25"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-09-01"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Albisgütli: Tramhaltestelle Strassenverkehrsamt",
+      "date": "2026-09-04"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-10-06"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Albisgütli: Tramhaltestelle Strassenverkehrsamt",
+      "date": "2026-10-09"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-11-10"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Albisgütli: Tramhaltestelle Strassenverkehrsamt",
+      "date": "2026-11-13"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Saalsporthalle: Giesshübelstrasse 41",
+      "date": "2026-12-15"
+    },
+    {
+      "plz": "8045",
+      "station": "8045, Albisgütli: Tramhaltestelle Strassenverkehrsamt",
+      "date": "2026-12-18"
+    },
+    {
+      "plz": "8046",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-01-10"
+    },
+    {
+      "plz": "8046",
+      "station": "8046, Affoltern: Schulhaus Ruggächer",
+      "date": "2026-02-14"
+    },
+    {
+      "plz": "8046",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-03-21"
+    },
+    {
+      "plz": "8046",
+      "station": "8046, Affoltern: Schulhaus Ruggächer",
+      "date": "2026-05-02"
+    },
+    {
+      "plz": "8046",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-06-13"
+    },
+    {
+      "plz": "8046",
+      "station": "8046, Affoltern: Schulhaus Ruggächer",
+      "date": "2026-08-22"
+    },
+    {
+      "plz": "8046",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-09-26"
+    },
+    {
+      "plz": "8046",
+      "station": "8046, Affoltern: Schulhaus Ruggächer",
+      "date": "2026-10-31"
+    },
+    {
+      "plz": "8046",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-12-05"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-01-15"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-01-28"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-02-19"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-03-04"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-03-26"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-04-10"
+    },
+    {
+      "plz": "8047",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-04-25"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-05-07"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-05-21"
+    },
+    {
+      "plz": "8047",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-05-30"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-06-16"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-06-29"
+    },
+    {
+      "plz": "8047",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-07-04"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-08-26"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-09-08"
+    },
+    {
+      "plz": "8047",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-09-12"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-09-30"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-10-13"
+    },
+    {
+      "plz": "8047",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-10-17"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-11-04"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Triemlistrasse 16",
+      "date": "2026-11-17"
+    },
+    {
+      "plz": "8047",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-11-21"
+    },
+    {
+      "plz": "8047",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-12-09"
+    },
+    {
+      "plz": "8048",
+      "station": "8048, Altstetten: Dachslernstrasse 10",
+      "date": "2026-01-07"
+    },
+    {
+      "plz": "8048",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-01-16"
+    },
+    {
+      "plz": "8048",
+      "station": "8048, Altstetten: Dachslernstrasse 10",
+      "date": "2026-02-11"
+    },
+    {
+      "plz": "8048",
+      "station": "8004, Hardbrücke: Gugolzstrasse (Hardplatz)",
+      "date": "2026-02-20"
+    },
+    {
+      "plz": "8048",
+      "station": "8048, Altstetten: Dachslernstrasse 10",
+      "date": "2026-03-18"
+    },
+    {
+      "plz": "8048",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-03-27"
+    },
+    {
+      "plz": "8048",
+      "station": "8048, Altstetten: Dachslernstrasse 10",
+      "date": "2026-04-28"
+    },
+    {
+      "plz": "8048",
+      "station": "8004, Hardbrücke: Gugolzstrasse (Hardplatz)",
+      "date": "2026-05-08"
+    },
+    {
+      "plz": "8048",
+      "station": "8048, Altstetten: Dachslernstrasse 10",
+      "date": "2026-06-09"
+    },
+    {
+      "plz": "8048",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-06-17"
+    },
+    {
+      "plz": "8048",
+      "station": "8048, Altstetten: Dachslernstrasse 10",
+      "date": "2026-08-19"
+    },
+    {
+      "plz": "8048",
+      "station": "8004, Hardbrücke: Gugolzstrasse (Hardplatz)",
+      "date": "2026-08-27"
+    },
+    {
+      "plz": "8048",
+      "station": "8048, Altstetten: Dachslernstrasse 10",
+      "date": "2026-09-23"
+    },
+    {
+      "plz": "8048",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-10-01"
+    },
+    {
+      "plz": "8048",
+      "station": "8048, Altstetten: Dachslernstrasse 10",
+      "date": "2026-10-28"
+    },
+    {
+      "plz": "8048",
+      "station": "8004, Hardbrücke: Gugolzstrasse (Hardplatz)",
+      "date": "2026-11-05"
+    },
+    {
+      "plz": "8048",
+      "station": "8048, Altstetten: Dachslernstrasse 10",
+      "date": "2026-12-02"
+    },
+    {
+      "plz": "8048",
+      "station": "8004, Hardau/Letzigrund: Bullingerstrasse 58",
+      "date": "2026-12-10"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Tramschleife Wartau",
+      "date": "2026-02-02"
+    },
+    {
+      "plz": "8049",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-02-03"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Tramschleife Wartau",
+      "date": "2026-03-09"
+    },
+    {
+      "plz": "8049",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-03-10"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Tramschleife Wartau",
+      "date": "2026-04-15"
+    },
+    {
+      "plz": "8049",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-04-16"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Tramschleife Wartau",
+      "date": "2026-05-27"
+    },
+    {
+      "plz": "8049",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-05-28"
+    },
+    {
+      "plz": "8049",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-06-06"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Schule Lachenzelg",
+      "date": "2026-06-20"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Tramschleife Wartau",
+      "date": "2026-07-02"
+    },
+    {
+      "plz": "8049",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-07-03"
+    },
+    {
+      "plz": "8049",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-07-11"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Schule Lachenzelg",
+      "date": "2026-08-29"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Tramschleife Wartau",
+      "date": "2026-09-11"
+    },
+    {
+      "plz": "8049",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-09-14"
+    },
+    {
+      "plz": "8049",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-09-19"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Schule Lachenzelg",
+      "date": "2026-10-03"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Tramschleife Wartau",
+      "date": "2026-10-16"
+    },
+    {
+      "plz": "8049",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-10-19"
+    },
+    {
+      "plz": "8049",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-10-24"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Schule Lachenzelg",
+      "date": "2026-11-07"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Tramschleife Wartau",
+      "date": "2026-11-20"
+    },
+    {
+      "plz": "8049",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-11-23"
+    },
+    {
+      "plz": "8049",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-11-28"
+    },
+    {
+      "plz": "8049",
+      "station": "8049, Höngg: Schule Lachenzelg",
+      "date": "2026-12-12"
+    },
+    {
+      "plz": "8050",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-01-10"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-01-13"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-02-17"
+    },
+    {
+      "plz": "8050",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-03-21"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-03-25"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-04-27"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-05-05"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-06-01"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-06-12"
+    },
+    {
+      "plz": "8050",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-06-13"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-07-06"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-08-10"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-08-25"
+    },
+    {
+      "plz": "8050",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-09-26"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-09-28"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-09-29"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-11-02"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-11-03"
+    },
+    {
+      "plz": "8050",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-12-05"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-12-08"
+    },
+    {
+      "plz": "8050",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-12-14"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Schwamendingen: Schwamendingerplatz",
+      "date": "2026-01-08"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Hirzenbach: Tramendstation Linie 9",
+      "date": "2026-02-05"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Schwamendingen: Schwamendingerplatz",
+      "date": "2026-02-12"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Hirzenbach: Tramendstation Linie 9",
+      "date": "2026-03-12"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Schwamendingen: Schwamendingerplatz",
+      "date": "2026-03-19"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Hirzenbach: Tramendstation Linie 9",
+      "date": "2026-04-20"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Schwamendingen: Schwamendingerplatz",
+      "date": "2026-04-29"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Hirzenbach: Tramendstation Linie 9",
+      "date": "2026-06-02"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Schwamendingen: Schwamendingerplatz",
+      "date": "2026-06-10"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Hirzenbach: Tramendstation Linie 9",
+      "date": "2026-07-08"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Schwamendingen: Schwamendingerplatz",
+      "date": "2026-08-20"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Hirzenbach: Tramendstation Linie 9",
+      "date": "2026-09-15"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Schwamendingen: Schwamendingerplatz",
+      "date": "2026-09-24"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Hirzenbach: Tramendstation Linie 9",
+      "date": "2026-10-20"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Schwamendingen: Schwamendingerplatz",
+      "date": "2026-10-29"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Hirzenbach: Helen-Keller-Strasse 18 (Heerenschürli)",
+      "date": "2026-11-24"
+    },
+    {
+      "plz": "8051",
+      "station": "8051, Schwamendingen: Schwamendingerplatz",
+      "date": "2026-12-03"
+    },
+    {
+      "plz": "8052",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-01-10"
+    },
+    {
+      "plz": "8052",
+      "station": "8052, Seebach: Tramhaltestelle Seebach",
+      "date": "2026-01-30"
+    },
+    {
+      "plz": "8052",
+      "station": "8052, Seebach: Tramhaltestelle Seebach",
+      "date": "2026-03-06"
+    },
+    {
+      "plz": "8052",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-03-21"
+    },
+    {
+      "plz": "8052",
+      "station": "8052, Seebach: Tramhaltestelle Seebach",
+      "date": "2026-04-14"
+    },
+    {
+      "plz": "8052",
+      "station": "8052, Seebach: Tramhaltestelle Seebach",
+      "date": "2026-05-26"
+    },
+    {
+      "plz": "8052",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-06-13"
+    },
+    {
+      "plz": "8052",
+      "station": "8052, Seebach: Tramhaltestelle Seebach",
+      "date": "2026-07-01"
+    },
+    {
+      "plz": "8052",
+      "station": "8052, Seebach: Tramhaltestelle Seebach",
+      "date": "2026-09-10"
+    },
+    {
+      "plz": "8052",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-09-26"
+    },
+    {
+      "plz": "8052",
+      "station": "8052, Seebach: Tramhaltestelle Seebach",
+      "date": "2026-10-15"
+    },
+    {
+      "plz": "8052",
+      "station": "8052, Seebach: Tramhaltestelle Seebach",
+      "date": "2026-11-19"
+    },
+    {
+      "plz": "8052",
+      "station": "8046, Seebach: Schule Hürstholz",
+      "date": "2026-12-05"
+    },
+    {
+      "plz": "8053",
+      "station": "8053, Witikon: Berghaldenstrasse 4",
+      "date": "2026-01-09"
+    },
+    {
+      "plz": "8053",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-01-27"
+    },
+    {
+      "plz": "8053",
+      "station": "8053, Witikon: Berghaldenstrasse 4",
+      "date": "2026-02-13"
+    },
+    {
+      "plz": "8053",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-03-03"
+    },
+    {
+      "plz": "8053",
+      "station": "8053, Witikon: Berghaldenstrasse 4",
+      "date": "2026-03-20"
+    },
+    {
+      "plz": "8053",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-04-09"
+    },
+    {
+      "plz": "8053",
+      "station": "8053, Witikon: Berghaldenstrasse 4",
+      "date": "2026-04-30"
+    },
+    {
+      "plz": "8053",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-05-20"
+    },
+    {
+      "plz": "8053",
+      "station": "8053, Witikon: Berghaldenstrasse 4",
+      "date": "2026-06-11"
+    },
+    {
+      "plz": "8053",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-06-26"
+    },
+    {
+      "plz": "8053",
+      "station": "8053, Witikon: Berghaldenstrasse 4",
+      "date": "2026-08-21"
+    },
+    {
+      "plz": "8053",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-09-07"
+    },
+    {
+      "plz": "8053",
+      "station": "8053, Witikon: Berghaldenstrasse 4",
+      "date": "2026-09-25"
+    },
+    {
+      "plz": "8053",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-10-12"
+    },
+    {
+      "plz": "8053",
+      "station": "8053, Witikon: Berghaldenstrasse 4",
+      "date": "2026-10-30"
+    },
+    {
+      "plz": "8053",
+      "station": "8008, Weinegg: Tramhaltestelle Burgwies (Tram-Museum)",
+      "date": "2026-11-16"
+    },
+    {
+      "plz": "8053",
+      "station": "8053, Witikon: Berghaldenstrasse 4",
+      "date": "2026-12-04"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-01-15"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-01-28"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-02-19"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-03-04"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-03-26"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-04-10"
+    },
+    {
+      "plz": "8055",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-04-25"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-05-07"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-05-21"
+    },
+    {
+      "plz": "8055",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-05-30"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-06-16"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-06-29"
+    },
+    {
+      "plz": "8055",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-07-04"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-08-26"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-09-08"
+    },
+    {
+      "plz": "8055",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-09-12"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-09-30"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Tramendstation Linie 3",
+      "date": "2026-10-13"
+    },
+    {
+      "plz": "8055",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-10-17"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-11-04"
+    },
+    {
+      "plz": "8055",
+      "station": "8055, Triemli: Schule Küngenmatt",
+      "date": "2026-11-21"
+    },
+    {
+      "plz": "8055",
+      "station": "8047, Albisrieden: Gutstrasse 197 (Stadtgärtnerei)",
+      "date": "2026-12-09"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-01-13"
+    },
+    {
+      "plz": "8057",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-02-06"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-02-17"
+    },
+    {
+      "plz": "8057",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-03-13"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-03-25"
+    },
+    {
+      "plz": "8057",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-04-21"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-04-27"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-05-05"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-06-01"
+    },
+    {
+      "plz": "8057",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-06-03"
+    },
+    {
+      "plz": "8057",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-06-06"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-06-12"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-07-06"
+    },
+    {
+      "plz": "8057",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-07-09"
+    },
+    {
+      "plz": "8057",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-07-11"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-08-10"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-08-25"
+    },
+    {
+      "plz": "8057",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-09-16"
+    },
+    {
+      "plz": "8057",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-09-19"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-09-28"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-09-29"
+    },
+    {
+      "plz": "8057",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-10-21"
+    },
+    {
+      "plz": "8057",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-10-24"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-11-02"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-11-03"
+    },
+    {
+      "plz": "8057",
+      "station": "8057, Unterstrass: Tramdepot Irchel",
+      "date": "2026-11-25"
+    },
+    {
+      "plz": "8057",
+      "station": "8037, Wipkingen: Schule Waidhalde",
+      "date": "2026-11-28"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Oerlikon: Marktplatz Oerlikon",
+      "date": "2026-12-08"
+    },
+    {
+      "plz": "8057",
+      "station": "8050, Saatlen: Herbstweg 120 (Kirche)",
+      "date": "2026-12-14"
+    },
+    {
+      "plz": "8064",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-02-03"
+    },
+    {
+      "plz": "8064",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-03-10"
+    },
+    {
+      "plz": "8064",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-04-16"
+    },
+    {
+      "plz": "8064",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-05-28"
+    },
+    {
+      "plz": "8064",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-07-03"
+    },
+    {
+      "plz": "8064",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-09-14"
+    },
+    {
+      "plz": "8064",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-10-19"
+    },
+    {
+      "plz": "8064",
+      "station": "8064, Hardturm: Tramhaltestelle Hardturm",
+      "date": "2026-11-23"
+    }
+  ]
+}
