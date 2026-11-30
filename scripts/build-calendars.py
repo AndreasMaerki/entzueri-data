@@ -65,9 +65,48 @@ def http_get(url: str) -> str | None:
             pass
 
 
+def write_atomic(out_path: Path, calendar: dict) -> None:
+    """Write a JSON file via a temp file + reload-validation, so a crash or a
+    bad payload can never leave a truncated file behind."""
+    tmp_name = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w",
+            encoding="utf-8",
+            delete=False,
+            dir=out_path.parent,
+            prefix=out_path.name + ".",
+            suffix=".tmp",
+        ) as tmp:
+            tmp_name = tmp.name
+            json.dump(calendar, tmp, ensure_ascii=False, indent=2)
+            tmp.write("\n")
+        reloaded = json.loads(Path(tmp_name).read_text(encoding="utf-8"))
+        if (
+            reloaded.get("stream") != calendar["stream"]
+            or reloaded.get("year") != calendar["year"]
+            or len(reloaded.get("rows", [])) != len(calendar["rows"])
+        ):
+            raise ValueError("calendar payload failed reload-validation")
+        Path(tmp_name).replace(out_path)
+    finally:
+        if tmp_name is not None:
+            try:
+                Path(tmp_name).unlink()
+            except OSError:
+                pass
+
+
 def parse_calendar(text: str, kind: str, stream: str, year: int) -> dict:
     rows = list(csv.reader(io.StringIO(text)))
     if not rows:
+        return {"stream": stream, "kind": kind, "year": year, "rows": []}
+    # Sanity check the header row against the expected schema, so an error
+    # page or a format-shifted download is rejected rather than silently
+    # parsed into garbage rows.
+    header = [field.strip().lower().replace("_", "").replace(" ", "") for field in rows[0]]
+    expected = ["plz", "abholdatum"] if kind == "district" else ["plz", "station", "abholdatum"]
+    if header != expected:
         return {"stream": stream, "kind": kind, "year": year, "rows": []}
     # Drop the header row.
     records = rows[1:]
@@ -133,7 +172,7 @@ def main() -> int:
                     print(f"  skipped (no valid rows for {year}): {url}")
                 continue
             out_path = OUTDIR / f"{stream}_{year}.json"
-            out_path.write_text(json.dumps(calendar, ensure_ascii=False, indent=2) + "\n")
+            write_atomic(out_path, calendar)
             print(f"  -> {out_path.relative_to(OUTDIR.parents[1])} ({len(calendar['rows'])} rows)")
 
     if failed:
