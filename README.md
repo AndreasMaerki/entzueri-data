@@ -50,7 +50,9 @@ Facility streams add `"station"` per row.
 A scheduled GitHub Actions workflow (`.github/workflows/update-data.yml`)
 refreshes the data weekly (Monday 05:00 UTC) and can also be triggered manually
 via `workflow_dispatch`. The workflow validates the fetched files before
-committing; if validation fails, nothing is committed.
+committing; if validation fails, nothing is committed. Validation rejects
+truncated or non-JSON downloads, unexpected CSV headers, too many invalid rows,
+and any file that shrinks to under half the size of the one it would replace.
 
 Calendars are mirrored for the current and next year. The current year is
 required — a failure fails the whole run. The next year is skipped with a
@@ -65,5 +67,6 @@ bash scripts/fetch-data.sh
 ## License & attribution
 
 The data is from the City of Zurich, licensed CC0 (<https://creativecommons.org/publicdomain/zero/1.0/>).
-It is reproduced here unchanged so it can be served as static files.
+The GeoJSON is reproduced unchanged; the calendar CSVs are only normalized to
+JSON (see above), so they can be served as static files.
 This repository is **not** affiliated with or endorsed by the City of Zurich.
